@@ -44,3 +44,20 @@ The significant revenue spike in 2025 may have been influenced by macroeconomic 
 <h1 align="center">
   <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Dashboard.png" width="780">
   <br>
+<h2 align="center">YoY Sales Trends</h2>
+
+Starting in March 2026, the company experienced a sustained year-over-year revenue decline, with an average monthly decrease of approximately 37% across seven consecutive months.
+
+The number of orders followed a similar downward trend, with an average monthly year-over-year decline of approximately 32%. This suggests customer retention, pricing, or product market fit issues. Tech Hub may need re-strategize through marketing promotions or change in pricing.
+
+Meanwhile, AOV showed relatively minor negative fluctuations, suggesting that the decline in revenue was primarily driven by a reduction in order volume rather than a substantial decrease in average order value.
+
+Despite this downward trend, performance across all three key metrics during the first three quarters of 2026 remained above the 2024 baseline. Revenue and order count were 99% and 64% higher, respectively, compared to the same period in 2024.
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/YOY.png" width="800">
+  <br>
+<h2 align="center">MoM Sales Trends</h2>
+<h4 align="center">Sales performance exhibits seasonal fluctuations, while Average Order Value (AOV) remains relatively stable</h4>
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/MOM.png" width="600">
+  <br>
