@@ -152,3 +152,32 @@ In January, the company's revenue recorded a sharp 43% decline compared to the p
   <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Decline_in_Direct_and_Email_Channels.png" width="750">
 </h1>
 <p>
+<h2 align="center">Regional Results</h2>
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Regional_Results.png" width="750">
+</h1>
+<p>
+
+<table>
+<tr>
+<td width="40%" valign="top">
+<img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Product_By_Regions.png" width="400">
+</td>
+<td width="60%" valign="top">
+<p><strong>North America is the largest revenue contributor across all Tech Hub products.</strong></p>
+<p>&bull;&nbsp; Accounts for an average of 53% of total revenue per product.</p>
+<p>&bull;&nbsp; Generated $1.2 million in revenue in the first three quarters of 2026.</p>
+<hr>
+<p><strong>In contrast, Latin America is the weakest-performing region.</strong></p>
+<p>&bull;&nbsp; Each product contributes only around 5% of its total revenue on average.</p>
+<p>&bull;&nbsp; Generated approximately $100K in revenue in the first three quarters of 2026.</p>
+<hr>
+<p><strong>North America accounted for the largest share of the company's revenue decline in 2026.</strong></p>
+<p>&bull;&nbsp; Lower sales volumes of the <strong>27-inch 4K Gaming Monitor</strong> and <strong>Nintendo Switch</strong> resulted in revenue declines of 29% and 20%, respectively.</p>
+<p>&bull;&nbsp; <strong>Sony PlayStation</strong> was the only product in North America to recover to its 2025 revenue level, generating $440K in the first three quarters of 2026, while revenue in other regions fell by 60% to 72%.</p>
+<hr>
+<p><strong>Sony PlayStation sales in EMEA have reached a critical low.</strong></p>
+<p>&bull;&nbsp; Generated only <strong>$30K in revenue in Q2–Q3 2026</strong>, compared with <strong>$50K in Q1 2026</strong>, with no sales recorded in March or April 2026.</p>
+</td>
+</tr>
+</table>
