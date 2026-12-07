@@ -59,5 +59,9 @@ Despite this downward trend, performance across all three key metrics during the
 <h2 align="center">MoM Sales Trends</h2>
 <h4 align="center">Sales performance exhibits seasonal fluctuations, while Average Order Value (AOV) remains relatively stable</h4>
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/MOM.png" width="600">
-  <br>
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/MOM.png" width="680">
+</h1>
+
+<p>
+In January, the company's revenue recorded a sharp 43% decline compared to the previous month. Potential contributing factors may include a seasonal decline in consumer demand following the holiday period, as well as increased competition from companies launching post-holiday promotional campaigns.
+</p>
