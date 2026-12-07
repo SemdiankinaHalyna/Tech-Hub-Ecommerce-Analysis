@@ -59,9 +59,44 @@ Despite this downward trend, performance across all three key metrics during the
 <h2 align="center">MoM Sales Trends</h2>
 <h4 align="center">Sales performance exhibits seasonal fluctuations, while Average Order Value (AOV) remains relatively stable</h4>
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/MOM.png" width="680">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/MOM.png" width="650">
 </h1>
 
 <p>
 In January, the company's revenue recorded a sharp 43% decline compared to the previous month. Potential contributing factors may include a seasonal decline in consumer demand following the holiday period, as well as increased competition from companies launching post-holiday promotional campaigns.
 </p>
+<h2 align="center">Product performance</h2>
+<h4 align="center">88% of the company's orders are from just three products</h4>
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Product_Perfomance.png" width="750">
+</h1>
+
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3 align="center">Best-Selling Products</h3>
+<p>&bull;&nbsp; Three products account for 88% of the company's orders: the Nintendo Switch (49%), 27in 4K Gaming Monitor (21%), and JBL Quantum 100 Gaming Headset (18%).</p>
+<p>&bull;&nbsp; However, their contributions to total revenue differ considerably. The 27in 4K Gaming Monitor generates the largest share of revenue, while the JBL Quantum 100 Gaming Headset contributes less than 2%.</p>
+<p>&bull;&nbsp; The remaining four products collectively account for less than 12% of all orders.</p>
+</td>
+<td width="34%" valign="top">
+<h3 align="center">Revenue Performance by Product</h3>
+<p>&bull;&nbsp; The 27in 4K Gaming Monitor has demonstrated consistently strong sales performance, generating $2,473,669 in revenue (32% of total revenue). It is the company's highest revenue-generating product overall.</p>
+<p>&bull;&nbsp; The second- and third-highest revenue contributors are the Nintendo Switch, generating $2,117,966 (28%), and the Sony PlayStation 5 Bundle, generating $2,009,548 (27%).</p>
+<p>&bull;&nbsp; Notably, the Sony PlayStation 5 Bundle is also the most expensive product, with an average selling price of $1,653. As a result, even relatively small fluctuations in its sales or return volume can have a significant impact on the company's overall revenue.</p>
+<p>&bull;&nbsp; These three products generate the largest share of total revenue and will therefore be selected for further in-depth analysis.</p>
+</td>
+<td width="33%" valign="top">
+<h3 align="center">Underperforming Products</h3>
+<p>&bull;&nbsp; The Razer Pro Gaming Headset and Dell Gaming Mouse are the weakest-performing products, each contributing less than 1% of total revenue and orders.</p>
+<p>&bull;&nbsp; Both products are relatively new, having been introduced in early 2025. Their limited sales performance suggests that additional measures may be needed to stimulate demand and strengthen their market position.</p>
+<p>&bull;&nbsp; The Razer Pro Gaming Headset generated only $1,970 in revenue from 15 units sold, showing extremely low demand compared to other products. Furthermore, no sales were recorded in several months.</p>
+<p>&bull;&nbsp; The Dell Gaming Mouse generated $45,584 in revenue. However, this result was largely driven by a temporary sales peak between September 2025 and February 2026, while sales outside this period were considerably lower.</p>
+</td>
+</tr>
+</table>
+<h4 align="center">Product Sales Surget in 2025 but where not Sustained at the Higher Levels</h4>
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Product_Sales.png" width="700">
+</h1>
