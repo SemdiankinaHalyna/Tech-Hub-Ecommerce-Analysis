@@ -71,7 +71,6 @@ In January, the company's revenue recorded a sharp 43% decline compared to the p
   <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Product_Perfomance.png" width="750">
 </h1>
 
-
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -100,3 +99,17 @@ In January, the company's revenue recorded a sharp 43% decline compared to the p
 <h1 align="center">
   <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Product_Sales.png" width="700">
 </h1>
+<h2 align="center">Refund Rates</h2>
+<h4 align="center">27in 4K Gaming Monitor – Highest Refund Amount and Refund Rate by Units </h4>
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Refunds.png" width="700">
+</h1>
+<p>
+  
+-	The 27in 4K Gaming Monitor and Nintendo Switch have consistently recorded the highest refund rates over the three-year period. Combined, refunds for these two products reduced the company's revenue by $786,637 over the reporting period.
+  
+-	In 2024–2025, the Sony PlayStation 5 Bundle and Lenovo IdeaPad Gaming 3 also recorded high refund amounts, resulting in a combined revenue reduction of $394,853. However, the situation improved considerably in 2026, with the combined refund amount falling to just $54,416.
+
+-	In contrast, the JBL Quantum 100 Gaming Headset has the lowest refund rate among all products, at just 3%. It is also the company's cheapest product and one of its best-selling items, with 5,386 units sold and only 172 returned. This low refund rate may indicate a high level of customer satisfaction and positive product performance. However, its relatively low price could also play a role, as customers may be less likely to initiate returns for lower-value purchases.
+
+</p>
