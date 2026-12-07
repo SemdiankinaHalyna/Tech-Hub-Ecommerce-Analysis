@@ -185,6 +185,6 @@ In January, the company's revenue recorded a sharp 43% decline compared to the p
 <h4 align="center">Product Revenue Performance by Region
 </h4>
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Decline_in_Direct_and_Email_Channels.png" width="750">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Regional_Results_USD.png" width="750">
 </h1>
 <p>
