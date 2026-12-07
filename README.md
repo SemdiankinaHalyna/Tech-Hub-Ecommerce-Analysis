@@ -149,6 +149,6 @@ In January, the company's revenue recorded a sharp 43% decline compared to the p
 (Q1–Q3 2025 vs. Q1–Q3 2026)
 </h4>
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Marketing_Channels.png" width="750">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Decline_in_Direct_and_Email_Channels.png" width="750">
 </h1>
 <p>
