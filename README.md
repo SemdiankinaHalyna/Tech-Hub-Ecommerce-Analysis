@@ -100,7 +100,7 @@ In January, the company's revenue recorded a sharp 43% decline compared to the p
   <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Product_Sales.png" width="700">
 </h1>
 <h2 align="center">Refund Rates</h2>
-<h4 align="center">27in 4K Gaming Monitor – Highest Refund Amount and Refund Rate by Units </h4>
+<h4 align="center">27in 4K Gaming Monitor – Highest Refund Amount and Refund Rate by Units.</h4>
 <h1 align="center">
   <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Refunds.png" width="700">
 </h1>
@@ -113,3 +113,42 @@ In January, the company's revenue recorded a sharp 43% decline compared to the p
 -	In contrast, the JBL Quantum 100 Gaming Headset has the lowest refund rate among all products, at just 3%. It is also the company's cheapest product and one of its best-selling items, with 5,386 units sold and only 172 returned. This low refund rate may indicate a high level of customer satisfaction and positive product performance. However, its relatively low price could also play a role, as customers may be less likely to initiate returns for lower-value purchases.
 
 </p>
+<h2 align="center">Marketing Channel Effectiveness</h2>
+<h4 align="center">Direct Remains the Dominant Source of Revenue, although its Share of Total Revenue has Declined from 86% to 76%.</h4>
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Marketing_Channels.png" width="750">
+</h1>
+<p>
+  
+**Revenue Distribution by Marketing Channel**
+  
+-	Direct remains the dominant sales channel, generating $6.39 million in total revenue.
+  
+- In contrast, Social Media contributed the smallest amount, generating only $154K, or approximately 2% of total revenue.
+
+- Despite some positive revenue trends, Affiliate and Paid Search remain relatively small contributors to overall sales, with their revenue shares 7% in 2026. This highlights potential opportunities to expand customer acquisition through these channels and strengthen partnerships with affiliate publishers.
+  
+**Revenue Decline in 2026**
+
+-	The decline in revenue in 2026 was driven by two channels: direct and email.
+  
+-	Revenue generated through direct reached $1,620,863. This decline was observed across all highest revenue-generating products, which recorded revenue decreases ranging from 24% to 52%.
+   
+- Email revenue also dropped sharply, generating only $124,813 in 2026. Similar to direct, all highest revenue-generating products experienced a decline in revenue through this channel, ranging from 37% to 70%.
+  
+**Average Order Value by Marketing Channel**
+
+- AOV across most marketing channels remains relatively close to the overall average of $284, with some differences between channels.
+  
+- Direct generates the highest average order value, at $308 per order.
+  
+-	In contrast, email and paid search record the lowest AOVs, at $217 and $220, respectively. This creates an opportunity to review the strategies used in these channels and explore ways to increase their average order value.
+
+</p>
+<h4 align="center">Revenue Decline Across Top-Selling Products in Direct and Email Channels 
+(Q1–Q3 2025 vs. Q1–Q3 2026)
+</h4>
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Marketing_Channels.png" width="750">
+</h1>
+<p>
