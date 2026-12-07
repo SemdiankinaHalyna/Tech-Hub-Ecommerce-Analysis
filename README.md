@@ -22,3 +22,10 @@ Reporting to the Head of Operations, an in-depth analysis was conducted to evalu
 -	**Marketing Channel Effectiveness – Analysing customer acquisition channels to evaluate their effectiveness, identify potential growth opportunities, and optimize marketing budget allocation.**
 -	**Refund Rate Analysis – Analysing individual products by refund frequency and revenue impact to inform strategic product decisions.**
 -	**Regional results – Evaluating regional demand and product performance within the regions to identify areas for improvement.**
+
+<h2 align="center">Data Structure Overview</h2>
+
+The database structure as seen below consists of four tables: orders, customers, geo_lookup, and order_status, with a total row count of 27,620 records.
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Tech_Hub.png" width="300">
+  <br>
