@@ -1,7 +1,7 @@
 
 
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Tech_Hub.png" width="300">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Tech_Hub_.png" width="300">
   <br>
   Ecommerce Performance Report
 </h1>
@@ -24,8 +24,23 @@ Reporting to the Head of Operations, an in-depth analysis was conducted to evalu
 -	**Regional results – Evaluating regional demand and product performance within the regions to identify areas for improvement.**
 
 <h2 align="center">Data Structure Overview</h2>
+The database structure as seen below consists of four tables:
 
-The database structure as seen below consists of four tables: orders, customers, geo_lookup, and order_status, with a total row count of 27,620 records.
+orders, customers, geo_lookup, and order_status, with a total row count of 27,620 records.
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Tech_Hub.png" width="300">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/ERD.png" width="600">
+  <br>
+  <h1 align="center">Executive summary</h1>
+
+ <h2 align="center">Overview of Findings</h2>
+
+Throughout 2024 and 2025, the company demonstrated a consistent upward trend in monthly revenue, increasing from approximately $100K in January 2024 to $5.5M in December 2025. Following this peak, revenue declined sharply, reaching approximately $235K in August 2026, which was close to the average monthly revenue over the entire reporting period.
+
+In September 2026, revenue increased by approximately 40%. This growth may be associated with seasonal demand, as a similar pattern was observed in previous years.
+Overall, from January to September 2026, the company's revenue decreased by nearly 24% compared to the same period in 2025. During the same period, the number of orders declined by 20%, while Average Order Value (AOV) decreased by 5%.
+
+The significant revenue spike in 2025 may have been influenced by macroeconomic factors. Consequently, the subsequent decline in 2026 could partly reflect a return to previous market conditions. However, to gain a more comprehensive understanding of the factors behind this decline, the following sections examine other potential contributors to the company's performance and highlight key opportunities for improvement.
+
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Dashboard.png" width="780">
   <br>
