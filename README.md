@@ -188,3 +188,76 @@ In January, the company's revenue recorded a sharp 43% decline compared to the p
   <img src="https://raw.githubusercontent.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/main/Screenshots/Regional_Results_USD.png" width="750">
 </h1>
 <p>
+<h2 align="center">Recommendations</h2>
+<table>
+<tr>
+<th width="6%">Priority</th>
+<th width="34%">Action</th>
+<th width="14%">Owner</th>
+<th width="26%">Expected Impact</th>
+<th width="20%">Metric to Track</th>
+</tr>
+<tr>
+<td align="center"><strong>P0</strong></td>
+<td>Implement regular plan-vs-actual analysis of revenue and key business metrics, broken down by working days, and monitor the results weekly.</td>
+<td>Finance / FP&A</strong></td>
+<td>This will help identify underperforming metrics, determine the causes of deviations, and set specific operational actions <strong>to ensure revenue targets are met</strong>.</td>
+<td>Number of orders, AOV, number of leads, CPL, CAC, conversion rate</td>
+</tr>
+<tr>
+<td align="center"><strong>P0</strong></td>
+<td>Build repeat-purchase email sequences, replenishment reminders, and “next product” recommendations.</td>
+<td>Marketing/CX</td>
+<td>Convert 10% of one-time buyers to repeat buyers <strong>→ ~ $394K incremental revenue</strong></td>
+<td>Repeat Purchase Rate (RPR), Customer Lifetime Value (LTV)</td>
+</tr>
+<tr>
+<td align="center"><strong>P0</strong></td>
+<td>Root-cause analysis on the 27in 4K Gaming Monitor and Nintendo Switch refunds: customer surveys, return reason categorization, Listing Accuracy Audit.</td>
+<td>Product / Ops</td>
+<td>Reduce the 27in 4K Gaming Monitor and Nintendo Switch refunds by 30% <strong>→ ~ $62K annual savings</strong></td>
+<td>Refund rate (Target: < 8%)</td>
+</tr>
+<tr>
+<td align="center"><strong>P0</strong></td>
+<td>Recover Sony PlayStation sales in EMEA: leverage remarketing and targeted advertising.</td>
+<td>Marketing</td>
+<td>Close 50% of the 2025–2026 sales volume gap <strong>→ ~ $63K incremental revenue</strong></td>
+<td>Units sold (Target: 37 units), revenue</td>
+</tr>
+<tr>
+<td align="center"><strong>P1</strong></td>
+<td>Increase average order value (AOV) through expanding the product range, promotional offers, product bundles, cross-selling complementary products, and upselling higher-priced alternatives during the sales process.</td>
+<td>Marketing / Sales</strong></td>
+<td>Increase AOV by 15% <strong>→ ~ $432K annual incremental revenue</strong></td>
+<td>AOV, Items per Order (IPO), Gross Profit per Order</td>
+</tr>
+<tr>
+<td align="center"><strong>P1</strong></td>
+<td>Adjust sales, inventory, and marketing plans to account for seasonal demand fluctuations.</td>
+<td>Finance / Marketing / Operations</td>
+<td>This will <strong>improve operational efficiency and more effective resource allocation</strong> throughout the year.</td>
+<td>Revenue, Units Sold, Forecast Accuracy, Stockout Rate</td>
+</tr>
+<tr>
+<td align="center"><strong>P2</strong></td>
+<td>Improve the sales performance of the Razer Pro Gaming Headset: increase product visibility, introduce cross-selling and product bundles, optimise the product page to increase conversion, develop targeted marketing campaigns.</td>
+<td>Marketing / Sales</strong></td>
+<td>Increase units sold to 500 units <strong>→ ~ $66K incremental revenue</strong></td>
+<td>Units Sold, revenue, Gross Profit Margin</td>
+</tr>
+<tr>
+<td align="center"><strong>P2</strong></td>
+<td>A/B test email campaigns and introduce segmented email marketing to increase both order volume and email channel AOV.</td>
+<td>Marketing</td>
+<td>Close 50% of email-to-direct AOV gap <strong>→ ~ $27K incremental revenue</strong></td>
+<td>Email channel AOV (Target: $262), Revenue by email channel</td>
+</tr>
+<tr>
+<td align="center"><strong>P2</strong></td>
+<td>Review Social Media advertising spend: reallocate the budget towards the most effective marketing channels based on return on investment.</td>
+<td>Marketing</td>
+<td><strong>Improve advertising efficiency</strong></td>
+<td>CAC, Revenue by Channel, ROMI, LTV</td>
+</tr>
+</table>
