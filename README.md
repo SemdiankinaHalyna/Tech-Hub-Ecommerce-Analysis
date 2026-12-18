@@ -22,6 +22,12 @@ Reporting to the Head of Operations, an in-depth analysis was conducted to evalu
 -	**Marketing Channel Effectiveness – Analysing customer acquisition channels to evaluate their effectiveness, identify potential growth opportunities, and optimize marketing budget allocation.**
 -	**Refund Rate Analysis – Analysing individual products by refund frequency and revenue impact to inform strategic product decisions.**
 -	**Regional results – Evaluating regional demand and product performance within the regions to identify areas for improvement.**
+<br>
+
+The interactive Power BI dashboard and supporting visualizations used for the analysis can be downloaded [here](https://github.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/blob/main/reports/Sales_Project.pbix).
+<br>
+
+The Python code used to clean and prepare the data for the dashboard can be found [here](https://github.com/SemdiankinaHalyna/Tech-Hub-Ecommerce-Analysis/blob/main/notebooks/Data_Cleaning_in_Pandas.ipynb).
 
 <h2 align="center">Data Structure Overview</h2>
 The database structure as seen below consists of four tables:
